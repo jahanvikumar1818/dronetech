@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | Drone Tech</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: { extend: { colors: { primary: '#005BFF', navy: '#0A1A35', lightBlue: '#EAF4FF', accent: '#00D4FF' }, fontFamily: { sans: ['Inter', 'sans-serif'] } } }
+        }
+    </script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; color: #0A1A35; }
+        .fade-in-up { opacity: 0; transform: translateY(40px); transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1); }
+        .fade-in-up.is-visible { opacity: 1; transform: translateY(0); }
+    </style>
+</head>
+<body class="bg-white">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-md border-b border-lightBlue">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center h-20">
+            <a href="index.html" class="flex items-center gap-2 cursor-pointer">
+                <div class="w-8 h-8 bg-gradient-to-br from-primary to-accent rounded-lg flex items-center justify-center text-white font-bold text-xl">D</div>
+                <span class="font-bold text-2xl tracking-tight text-navy">DRONETECH</span>
+            </a>
+            <div class="hidden md:flex space-x-8 items-center font-medium text-sm">
+                <a href="index.html" class="hover:text-primary transition-colors">Home</a>
+                <a href="about.html" class="hover:text-primary transition-colors">About Us</a>
+                <a href="services.html" class="text-primary transition-colors">Services</a>
+                <a href="contact.html" class="hover:text-primary transition-colors">Contact Us</a>
+            </div>
+            <a href="contact.html" class="hidden md:block bg-primary hover:bg-navy text-white px-6 py-2.5 rounded-full font-medium transition-all shadow-lg">Get a Quote</a>
+            <button id="menu-btn" class="md:hidden text-navy"><i data-lucide="menu" class="w-6 h-6 menu-icon"></i><i data-lucide="x" class="w-6 h-6 close-icon hidden"></i></button>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 absolute w-full shadow-xl">
+            <div class="px-4 pt-2 pb-6 flex flex-col space-y-2">
+                <a href="index.html" class="px-3 py-2 text-gray-700">Home</a>
+                <a href="about.html" class="px-3 py-2 text-gray-700">About Us</a>
+                <a href="services.html" class="px-3 py-2 text-primary font-bold">Services</a>
+                <a href="contact.html" class="px-3 py-2 text-gray-700">Contact Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="pt-40 pb-20 bg-gradient-to-b from-lightBlue to-white relative">
+        <div class="max-w-4xl mx-auto px-4 text-center fade-in-up">
+            <h4 class="text-primary font-semibold tracking-wider uppercase text-sm mb-4">Our Services</h4>
+            <h1 class="text-5xl lg:text-6xl font-extrabold tracking-tight mb-6 text-navy">Precision in Action.<br/><span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-accent">Innovation in Every Flight.</span></h1>
+            <p class="text-lg text-gray-600 leading-relaxed max-w-2xl mx-auto">At Drone Tech, we go beyond building drones — we deliver end-to-end drone and IoT services designed to solve real-world problems.</p>
+        </div>
+    </section>
+
+    <!-- 1. Agriculture Drones -->
+    <section class="py-20 bg-white border-b border-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12 items-center">
+            <div class="fade-in-up">
+                <div class="w-12 h-12 bg-lightBlue rounded-xl flex items-center justify-center mb-6"><i data-lucide="leaf" class="w-6 h-6 text-primary"></i></div>
+                <h2 class="text-3xl font-bold mb-2">Agriculture Drone Services</h2>
+                <h3 class="text-xl text-primary font-medium mb-4">Empowering Farmers with Smart Aerial Solutions</h3>
+                <p class="text-gray-600 mb-6 leading-relaxed">Agriculture is evolving — and so is the way we farm. Our Agriculture Drone Services help farmers adopt precision farming techniques that save time, resources, and effort while improving crop yield.</p>
+                
+                <div class="grid sm:grid-cols-2 gap-6 mb-6">
+                    <div>
+                        <h4 class="font-bold text-navy mb-2">Services Include:</h4>
+                        <ul class="space-y-2 text-sm text-gray-600 list-disc pl-5">
+                            <li>Pesticide and fertilizer spraying with uniform coverage</li>
+                            <li>Seeding, replanting, and crop monitoring</li>
+                            <li>Soil moisture and vegetation index mapping</li>
+                            <li>Real-time analytics via IoT integration</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-navy mb-2">Key Benefits:</h4>
+                        <ul class="space-y-2 text-sm text-gray-600 list-disc pl-5">
+                            <li>70% faster spraying</li>
+                            <li>30% chemical savings</li>
+                            <li>Reduced human labor and higher productivity</li>
+                            <li>Eco-friendly and water-efficient operations</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="bg-lightBlue p-4 rounded-xl border border-blue-100">
+                    <p class="text-sm font-medium"><span class="font-bold text-primary">Ideal For:</span> Farmers, cooperatives, agri-tech startups, and government agriculture programs.</p>
+                </div>
+            </div>
+            <div class="fade-in-up rounded-2xl overflow-hidden shadow-xl h-full min-h-[400px]">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRptGTYQur2yCJweePsIdgh33BJEjHBiN7XKqqiIlL3RA&s=10" alt="Agriculture Drone" class="w-full h-full object-cover">
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. FPV Drones -->
+    <section class="py-20 bg-gray-50 border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12 items-center">
+            <div class="fade-in-up rounded-2xl overflow-hidden shadow-xl h-full min-h-[400px] order-2 lg:order-1">
+                <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&q=80&w=800" alt="FPV Drone" class="w-full h-full object-cover">
+            </div>
+            <div class="fade-in-up order-1 lg:order-2">
+                <div class="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center mb-6"><i data-lucide="video" class="w-6 h-6 text-primary"></i></div>
+                <h2 class="text-3xl font-bold mb-2">FPV Drone Services</h2>
+                <h3 class="text-xl text-primary font-medium mb-4">Immersive, Fast, and Future-Ready</h3>
+                <p class="text-gray-600 mb-6 leading-relaxed">Our FPV (First-Person View) Drone Services bring speed and precision to industries where visuals and control matter most — from cinematography to inspection and training. We design, pilot, and customize FPV drones for thrilling experiences and critical operations alike.</p>
+                
+                <div class="grid sm:grid-cols-2 gap-6">
+                    <div>
+                        <h4 class="font-bold text-navy mb-2">Applications:</h4>
+                        <ul class="space-y-2 text-sm text-gray-600 list-disc pl-5">
+                            <li>Drone racing and sports events</li>
+                            <li>Real-estate and cinematic video shoots</li>
+                            <li>Industrial structure inspections</li>
+                            <li>Training and demo programs</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-navy mb-2">Features:</h4>
+                        <ul class="space-y-2 text-sm text-gray-600 list-disc pl-5">
+                            <li>High-definition live video feed</li>
+                            <li>Lightweight, agile frame design</li>
+                            <li>Real-time flight telemetry</li>
+                            <li>Pilot-controlled or automated operation modes</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Payload Drones -->
+    <section class="py-20 bg-white border-b border-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12 items-center">
+            <div class="fade-in-up">
+                <div class="w-12 h-12 bg-lightBlue rounded-xl flex items-center justify-center mb-6"><i data-lucide="package" class="w-6 h-6 text-primary"></i></div>
+                <h2 class="text-3xl font-bold mb-2">Payload Drone Services</h2>
+                <h3 class="text-xl text-primary font-medium mb-4">Reimagining Logistics with Aerial Transport</h3>
+                <p class="text-gray-600 mb-6 leading-relaxed">Transporting goods through the air isn’t science fiction — it’s what we do every day. Our Payload Drone Services deliver logistics, supply chain, and emergency delivery solutions using smart, high-capacity UAVs capable of carrying payloads up to 20 kg (customizable).</p>
+                
+                <div class="grid sm:grid-cols-2 gap-6">
+                    <div>
+                        <h4 class="font-bold text-navy mb-2">Use Cases:</h4>
+                        <ul class="space-y-2 text-sm text-gray-600 list-disc pl-5">
+                            <li>Medical and emergency supply delivery</li>
+                            <li>Industrial and warehouse logistics</li>
+                            <li>Border and remote-area transportation</li>
+                            <li>E-commerce last-mile delivery</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-navy mb-2">Advantages:</h4>
+                        <ul class="space-y-2 text-sm text-gray-600 list-disc pl-5">
+                            <li>Safe and contactless transport</li>
+                            <li>Optimized flight paths with AI and GPS</li>
+                            <li>Cost-effective for short-range deliveries</li>
+                            <li>Reliable in challenging terrains</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="fade-in-up rounded-2xl overflow-hidden shadow-xl h-full min-h-[400px]">
+                <img src="https://images.unsplash.com/photo-1473968512647-3e447244af8f?auto=format&fit=crop&q=80&w=800" alt="Payload Drone" class="w-full h-full object-cover">
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Assembly & Customization -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12 items-center">
+            <div class="fade-in-up rounded-2xl overflow-hidden shadow-xl h-full min-h-[400px] order-2 lg:order-1">
+                <img src="https://images.unsplash.com/photo-1508614589041-895b88991e3e?auto=format&fit=crop&q=80&w=800" alt="Assembly Service" class="w-full h-full object-cover">
+            </div>
+            <div class="fade-in-up order-1 lg:order-2">
+                <div class="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center mb-6"><i data-lucide="wrench" class="w-6 h-6 text-primary"></i></div>
+                <h2 class="text-3xl font-bold mb-2">Drone Assembly & Customization</h2>
+                <h3 class="text-xl text-primary font-medium mb-4">From Concept to Flight-Ready Innovation</h3>
+                <p class="text-gray-600 mb-6 leading-relaxed">Whether you’re a hobbyist, research lab, or enterprise, we provide professional drone assembly and customization services to turn your ideas into flying reality.</p>
+                
+                <div class="grid sm:grid-cols-2 gap-6">
+                    <div>
+                        <h4 class="font-bold text-navy mb-2">What We Offer:</h4>
+                        <ul class="space-y-2 text-sm text-gray-600 list-disc pl-5">
+                            <li>Complete drone assembly from parts</li>
+                            <li>Flight controller and software setup</li>
+                            <li>Sensor, payload, and camera integration</li>
+                            <li>Testing, calibration, and certification support</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-navy mb-2">Why Choose Us:</h4>
+                        <ul class="space-y-2 text-sm text-gray-600 list-disc pl-5">
+                            <li>Skilled engineering and R&D team</li>
+                            <li>Custom frame and payload design</li>
+                            <li>Quick turnaround and after-sales service</li>
+                            <li>Compatible with AI and IoT modules</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="py-24 bg-navy text-white text-center">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-bold mb-4 fade-in-up">Why Drone Tech <span class="text-accent">Services</span></h2>
+            <p class="text-gray-400 max-w-2xl mx-auto mb-16 fade-in-up">Our goal is simple — to make drone technology accessible, reliable, and revolutionary for every sector.</p>
+            
+            <div class="grid md:grid-cols-5 gap-6 fade-in-up">
+                <div class="bg-white/10 p-6 rounded-2xl border border-white/10 backdrop-blur-md">
+                    <i data-lucide="flag" class="w-8 h-8 text-accent mx-auto mb-4"></i>
+                    <h4 class="font-bold text-sm">100% Made in India drones and systems</h4>
+                </div>
+                <div class="bg-white/10 p-6 rounded-2xl border border-white/10 backdrop-blur-md">
+                    <i data-lucide="users" class="w-8 h-8 text-accent mx-auto mb-4"></i>
+                    <h4 class="font-bold text-sm">Expert R&D and certified pilots</h4>
+                </div>
+                <div class="bg-white/10 p-6 rounded-2xl border border-white/10 backdrop-blur-md">
+                    <i data-lucide="cpu" class="w-8 h-8 text-accent mx-auto mb-4"></i>
+                    <h4 class="font-bold text-sm">AI-enabled and IoT-connected operations</h4>
+                </div>
+                <div class="bg-white/10 p-6 rounded-2xl border border-white/10 backdrop-blur-md">
+                    <i data-lucide="target" class="w-8 h-8 text-accent mx-auto mb-4"></i>
+                    <h4 class="font-bold text-sm">Field-tested performance and accuracy</h4>
+                </div>
+                <div class="bg-white/10 p-6 rounded-2xl border border-white/10 backdrop-blur-md">
+                    <i data-lucide="headphones" class="w-8 h-8 text-accent mx-auto mb-4"></i>
+                    <h4 class="font-bold text-sm">End-to-end support — from design to deployment</h4>
+                </div>
+            </div>
+
+            <div class="mt-16 fade-in-up">
+                <h3 class="text-2xl font-bold mb-4">Let’s Work Together</h3>
+                <p class="text-gray-300 mb-8">Looking for a custom drone solution or field operation support? Get in touch with our expert team — and we’ll craft a plan tailored to your project.</p>
+                <a href="contact.html" class="bg-primary hover:bg-white hover:text-navy text-white px-8 py-4 rounded-full font-bold transition-colors shadow-lg inline-block">Contact Us</a>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        lucide.createIcons();
+        document.getElementById('menu-btn').addEventListener('click', () => {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+            document.querySelector('.menu-icon').classList.toggle('hidden');
+            document.querySelector('.close-icon').classList.toggle('hidden');
+        });
+        const observer = new IntersectionObserver(entries => entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('is-visible'); }));
+        document.querySelectorAll('.fade-in-up').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>

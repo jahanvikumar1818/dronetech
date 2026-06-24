@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Drone Tech</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = { theme: { extend: { colors: { primary: '#005BFF', navy: '#0A1A35', lightBlue: '#EAF4FF', accent: '#00D4FF' }, fontFamily: { sans: ['Inter', 'sans-serif'] } } } }
+    </script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; color: #0A1A35; }
+        .fade-in-up { opacity: 0; transform: translateY(40px); transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1); }
+        .fade-in-up.is-visible { opacity: 1; transform: translateY(0); }
+    </style>
+</head>
+<body class="bg-white">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-md border-b border-lightBlue">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center h-20">
+            <a href="index.html" class="flex items-center gap-2 cursor-pointer">
+                <div class="w-8 h-8 bg-gradient-to-br from-primary to-accent rounded-lg flex items-center justify-center text-white font-bold text-xl">D</div>
+                <span class="font-bold text-2xl tracking-tight text-navy">DRONETECH</span>
+            </a>
+            <div class="hidden md:flex space-x-8 items-center font-medium text-sm">
+                <a href="index.html" class="hover:text-primary transition-colors">Home</a>
+                <a href="about.html" class="text-primary transition-colors">About Us</a>
+                <a href="services.html" class="hover:text-primary transition-colors">Services</a>
+                <a href="contact.html" class="hover:text-primary transition-colors">Contact Us</a>
+            </div>
+            <a href="contact.html" class="hidden md:block bg-primary hover:bg-navy text-white px-6 py-2.5 rounded-full font-medium transition-all shadow-lg">Get a Quote</a>
+            <button id="menu-btn" class="md:hidden text-navy"><i data-lucide="menu" class="w-6 h-6 menu-icon"></i><i data-lucide="x" class="w-6 h-6 close-icon hidden"></i></button>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 absolute w-full shadow-xl">
+            <div class="px-4 pt-2 pb-6 flex flex-col space-y-2">
+                <a href="index.html" class="px-3 py-2 text-gray-700">Home</a>
+                <a href="about.html" class="px-3 py-2 text-primary font-bold">About Us</a>
+                <a href="services.html" class="px-3 py-2 text-gray-700">Services</a>
+                <a href="contact.html" class="px-3 py-2 text-gray-700">Contact Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- About Hero -->
+    <section class="pt-40 pb-20 bg-navy text-white relative overflow-hidden">
+        <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1527977966376-1c8408f9f108?auto=format&fit=crop&q=80&w=1600')] bg-cover bg-center opacity-20 mix-blend-overlay"></div>
+        <div class="max-w-5xl mx-auto px-4 text-center relative z-10 fade-in-up">
+            <h4 class="text-accent font-semibold tracking-wider uppercase text-sm mb-4">About Drone Tech</h4>
+            <h1 class="text-5xl lg:text-7xl font-extrabold tracking-tight mb-6">Revolutionizing the Skies.<br/><span class="text-primary">Redefining Innovation.</span></h1>
+            <p class="text-lg text-gray-300 leading-relaxed max-w-3xl mx-auto mb-6">At Drone Tech, we believe that technology is the new frontier of human progress — and we’re here to make it fly.</p>
+            <p class="text-md text-gray-400 leading-relaxed max-w-3xl mx-auto">Established in 2022 under the visionary leadership of Mr. Vardan Gupta, our company is committed to developing next-generation drones, IoT devices, and AI-driven systems that transform industries, empower people, and strengthen India’s technological self-reliance. What started as a small vision to bridge the gap between innovation and practicality has evolved into one of the most promising drone and IoT technology companies in India — blending engineering precision, creative intelligence, and real-world purpose.</p>
+        </div>
+    </section>
+
+    <!-- Our Story -->
+    <section class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-16 items-center">
+            <div class="fade-in-up">
+                <h2 class="text-4xl font-bold text-navy mb-6">Our <span class="text-primary">Story</span></h2>
+                <p class="text-gray-600 mb-4 leading-relaxed">The journey of Drone Tech began with a simple question — “How can we use technology to solve real problems across agriculture, defense, and daily life?”</p>
+                <p class="text-gray-600 mb-4 leading-relaxed">From this question emerged our mission: to create affordable, reliable, and intelligent aerial and IoT solutions that can empower every corner of India — from rural farmlands to advanced industrial zones.</p>
+                <p class="text-gray-600 mb-4 leading-relaxed">Starting with a small team of passionate engineers and innovators, we began designing our first agriculture drone prototype. Over time, our range expanded to include military drones, payload drones, IoT monitoring systems, and DIY learning kits.</p>
+                <div class="bg-lightBlue p-6 rounded-xl border-l-4 border-primary mt-6">
+                    <p class="italic text-navy font-medium">"Each product reflects our dedication to innovation, precision, and sustainability — ensuring that technology serves people, not the other way around."</p>
+                </div>
+            </div>
+            <div class="grid grid-cols-2 gap-4 fade-in-up">
+                <img src="https://images.unsplash.com/photo-1508614589041-895b88991e3e?auto=format&fit=crop&q=80&w=400" class="rounded-2xl h-64 object-cover w-full shadow-lg" alt="Drone Lab">
+                <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80&w=400" class="rounded-2xl h-64 object-cover w-full shadow-lg mt-8" alt="Tech Engineer">
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision & Mission -->
+    <section class="py-20 bg-gray-50 border-y border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-8">
+            <div class="bg-white p-10 rounded-3xl shadow-sm border border-gray-100 fade-in-up">
+                <div class="w-14 h-14 bg-lightBlue rounded-xl flex items-center justify-center mb-6"><i data-lucide="eye" class="w-7 h-7 text-primary"></i></div>
+                <h3 class="text-3xl font-bold mb-4 text-navy">Our Vision</h3>
+                <p class="text-gray-600 leading-relaxed mb-4">To become India’s leading drone and IoT technology company, globally recognized for innovation, reliability, and impact.</p>
+                <p class="text-gray-600 leading-relaxed">We envision a future where every industry, farmer, student, and defense unit has access to smart, efficient, and sustainable technological solutions built right here in India.</p>
+            </div>
+            <div class="bg-navy p-10 rounded-3xl shadow-sm text-white fade-in-up">
+                <div class="w-14 h-14 bg-primary/20 rounded-xl flex items-center justify-center mb-6"><i data-lucide="target" class="w-7 h-7 text-accent"></i></div>
+                <h3 class="text-3xl font-bold mb-4">Our Mission</h3>
+                <p class="text-gray-300 leading-relaxed mb-6">To revolutionize agriculture, healthcare, logistics, and defense through the integration of drone engineering, IoT, and artificial intelligence — making operations smarter, faster, and safer.</p>
+                <p class="text-gray-300 font-bold mb-2">We aim to:</p>
+                <ul class="space-y-3 text-sm text-gray-300">
+                    <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-accent mt-0.5"></i> Bring precision farming to every Indian farmer.</li>
+                    <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-accent mt-0.5"></i> Strengthen national defense and surveillance with reliable UAVs.</li>
+                    <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-accent mt-0.5"></i> Support automation and IoT connectivity for smart cities and industries.</li>
+                    <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-accent mt-0.5"></i> Empower students and innovators through hands-on DIY learning kits.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Values -->
+    <section class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-bold text-center text-navy mb-16 fade-in-up">Our Core <span class="text-primary">Values</span></h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="p-6 border border-gray-100 rounded-2xl bg-gray-50 fade-in-up">
+                    <i data-lucide="lightbulb" class="w-8 h-8 text-primary mb-4"></i>
+                    <h4 class="text-xl font-bold mb-2">Innovation</h4>
+                    <p class="text-gray-600 text-sm">We constantly challenge limits and rethink what’s possible through research, design, and cutting-edge technology.</p>
+                </div>
+                <div class="p-6 border border-gray-100 rounded-2xl bg-gray-50 fade-in-up">
+                    <i data-lucide="shield-check" class="w-8 h-8 text-primary mb-4"></i>
+                    <h4 class="text-xl font-bold mb-2">Reliability</h4>
+                    <p class="text-gray-600 text-sm">Every product is built to deliver consistent performance, ensuring safety, endurance, and stability under all conditions.</p>
+                </div>
+                <div class="p-6 border border-gray-100 rounded-2xl bg-gray-50 fade-in-up">
+                    <i data-lucide="leaf" class="w-8 h-8 text-primary mb-4"></i>
+                    <h4 class="text-xl font-bold mb-2">Sustainability</h4>
+                    <p class="text-gray-600 text-sm">We design drones and IoT devices that promote eco-friendly practices—reducing resource usage and promoting smart agriculture.</p>
+                </div>
+                <div class="p-6 border border-gray-100 rounded-2xl bg-gray-50 fade-in-up">
+                    <i data-lucide="flag" class="w-8 h-8 text-primary mb-4"></i>
+                    <h4 class="text-xl font-bold mb-2">Make in India</h4>
+                    <p class="text-gray-600 text-sm">Every drone and device we manufacture is a step towards Atmanirbhar Bharat (Self-Reliant India) — supporting indigenous innovation.</p>
+                </div>
+                <div class="p-6 border border-gray-100 rounded-2xl bg-gray-50 fade-in-up md:col-span-2">
+                    <i data-lucide="heart" class="w-8 h-8 text-primary mb-4"></i>
+                    <h4 class="text-xl font-bold mb-2">Customer Commitment</h4>
+                    <p class="text-gray-600 text-sm">We believe in long-term partnerships built on trust, transparency, and results. Every client, from a farmer to a research institute, is part of our extended family.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- R&D and Industries -->
+    <section class="py-24 bg-gray-50 border-y border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-16">
+            <div class="fade-in-up">
+                <h2 class="text-3xl font-bold mb-6 text-navy">Research & <span class="text-primary">Development</span></h2>
+                <p class="text-gray-600 mb-6">Innovation begins in our R&D Lab, where engineers, designers, and programmers collaborate to turn ideas into reality. Our research focuses on:</p>
+                <ul class="space-y-3 mb-6">
+                    <li class="flex items-center gap-3 bg-white p-3 rounded-lg border border-gray-100"><i data-lucide="navigation" class="w-5 h-5 text-primary"></i> Autonomous Drone Navigation Systems</li>
+                    <li class="flex items-center gap-3 bg-white p-3 rounded-lg border border-gray-100"><i data-lucide="scan" class="w-5 h-5 text-primary"></i> AI-based Object Detection & Terrain Mapping</li>
+                    <li class="flex items-center gap-3 bg-white p-3 rounded-lg border border-gray-100"><i data-lucide="wifi" class="w-5 h-5 text-primary"></i> Smart IoT Sensors for Agriculture and Industry</li>
+                    <li class="flex items-center gap-3 bg-white p-3 rounded-lg border border-gray-100"><i data-lucide="feather" class="w-5 h-5 text-primary"></i> Lightweight Material Engineering for UAVs</li>
+                    <li class="flex items-center gap-3 bg-white p-3 rounded-lg border border-gray-100"><i data-lucide="battery" class="w-5 h-5 text-primary"></i> Payload Optimization & Energy Efficiency</li>
+                </ul>
+                <p class="text-gray-600">Through continuous innovation, testing, and prototyping, we ensure that every V Drone Tech product exceeds performance expectations while remaining cost-effective and sustainable.</p>
+            </div>
+            <div class="fade-in-up">
+                <h2 class="text-3xl font-bold mb-6 text-navy">Industries <span class="text-primary">We Serve</span></h2>
+                <div class="space-y-4">
+                    <div class="bg-white p-4 rounded-xl border border-gray-100 shadow-sm">
+                        <h4 class="font-bold text-navy flex items-center gap-2 mb-1"><i data-lucide="tractor" class="w-5 h-5 text-primary"></i> Agriculture</h4>
+                        <p class="text-sm text-gray-600">Our drones help farmers automate spraying, seeding, and crop monitoring with high precision — improving yields and reducing labor.</p>
+                    </div>
+                    <div class="bg-white p-4 rounded-xl border border-gray-100 shadow-sm">
+                        <h4 class="font-bold text-navy flex items-center gap-2 mb-1"><i data-lucide="shield" class="w-5 h-5 text-primary"></i> Defense & Security</h4>
+                        <p class="text-sm text-gray-600">We develop tactical and reconnaissance drones for surveillance, intelligence, and mission-critical operations.</p>
+                    </div>
+                    <div class="bg-white p-4 rounded-xl border border-gray-100 shadow-sm">
+                        <h4 class="font-bold text-navy flex items-center gap-2 mb-1"><i data-lucide="package" class="w-5 h-5 text-primary"></i> Logistics & Delivery</h4>
+                        <p class="text-sm text-gray-600">Our payload drones transport goods efficiently and safely, even in remote or emergency areas.</p>
+                    </div>
+                    <div class="bg-white p-4 rounded-xl border border-gray-100 shadow-sm">
+                        <h4 class="font-bold text-navy flex items-center gap-2 mb-1"><i data-lucide="heart-pulse" class="w-5 h-5 text-primary"></i> Healthcare</h4>
+                        <p class="text-sm text-gray-600">We explore drone-based emergency delivery of medical supplies and IoT monitoring for rural health systems.</p>
+                    </div>
+                    <div class="bg-white p-4 rounded-xl border border-gray-100 shadow-sm">
+                        <h4 class="font-bold text-navy flex items-center gap-2 mb-1"><i data-lucide="graduation-cap" class="w-5 h-5 text-primary"></i> Education & Research</h4>
+                        <p class="text-sm text-gray-600">Through DIY kits and academic partnerships, we empower the next generation of innovators with hands-on learning experiences.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Conclusion & Future -->
+    <section class="py-24 bg-navy text-white relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-16 mb-16 fade-in-up">
+                <div>
+                    <h2 class="text-3xl font-bold mb-6">Technology Meets <span class="text-accent">Intelligence</span></h2>
+                    <p class="text-gray-300 mb-6 leading-relaxed">The future of drone technology lies in AI and IoT integration, and we are leading that transformation. Our drones are equipped with AI-enabled features like:</p>
+                    <ul class="grid grid-cols-2 gap-4 mb-6">
+                        <li class="bg-white/10 p-3 rounded text-sm text-accent font-medium">Real-time image recognition</li>
+                        <li class="bg-white/10 p-3 rounded text-sm text-accent font-medium">GPS mapping & data analytics</li>
+                        <li class="bg-white/10 p-3 rounded text-sm text-accent font-medium">Obstacle avoidance systems</li>
+                        <li class="bg-white/10 p-3 rounded text-sm text-accent font-medium">Predictive maintenance</li>
+                    </ul>
+                    <p class="text-gray-300 leading-relaxed">Combined with IoT connectivity, these systems make operations autonomous, data-driven, and precise — unlocking new possibilities for every sector.</p>
+                </div>
+                <div>
+                    <h2 class="text-3xl font-bold mb-6">Our <span class="text-accent">Impact</span></h2>
+                    <p class="text-gray-300 mb-6 leading-relaxed">We focus on creating real-world impact through innovative drone solutions. Our work enhances efficiency, improves accessibility, and supports various industries with reliable and smart technology.</p>
+                    <ul class="space-y-3 text-sm text-gray-300 mb-6">
+                        <li class="flex items-start gap-2"><i data-lucide="check-circle-2" class="w-5 h-5 text-accent shrink-0"></i> Helping farmers increase productivity through automated spraying and mapping.</li>
+                        <li class="flex items-start gap-2"><i data-lucide="check-circle-2" class="w-5 h-5 text-accent shrink-0"></i> Supporting government and defense with indigenous UAV technology.</li>
+                        <li class="flex items-start gap-2"><i data-lucide="check-circle-2" class="w-5 h-5 text-accent shrink-0"></i> Educating students and young innovators with DIY drone and IoT kits.</li>
+                        <li class="flex items-start gap-2"><i data-lucide="check-circle-2" class="w-5 h-5 text-accent shrink-0"></i> Promoting digital transformation in rural and industrial sectors.</li>
+                    </ul>
+                    <p class="text-white font-bold italic">"Every success story we create brings us closer to our vision of a smarter, safer, and stronger India."</p>
+                </div>
+            </div>
+
+            <div class="bg-white/5 border border-white/10 rounded-3xl p-10 text-center fade-in-up">
+                <h2 class="text-3xl font-bold mb-4">The Road <span class="text-accent">Ahead</span></h2>
+                <p class="text-gray-300 max-w-3xl mx-auto mb-8">At Drone Tech, the sky is not the limit — it’s just the beginning. We are investing heavily in AI, sensor technology, and next-generation aerial systems to expand into global markets while continuing to support India’s local innovation ecosystem.</p>
+                <div class="flex flex-wrap justify-center gap-4">
+                    <div class="bg-white/10 px-4 py-2 rounded-full text-sm font-medium border border-white/20">Autonomous Drones for Defense</div>
+                    <div class="bg-white/10 px-4 py-2 rounded-full text-sm font-medium border border-white/20">International Drone Exports</div>
+                    <div class="bg-white/10 px-4 py-2 rounded-full text-sm font-medium border border-white/20">Educational Collaborations</div>
+                    <div class="bg-white/10 px-4 py-2 rounded-full text-sm font-medium border border-white/20">Pilot Certification Programs</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        lucide.createIcons();
+        document.getElementById('menu-btn').addEventListener('click', () => {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+            document.querySelector('.menu-icon').classList.toggle('hidden');
+            document.querySelector('.close-icon').classList.toggle('hidden');
+        });
+        const observer = new IntersectionObserver(entries => entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('is-visible'); }));
+        document.querySelectorAll('.fade-in-up').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>
